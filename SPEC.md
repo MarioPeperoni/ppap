@@ -577,9 +577,10 @@ clicking it sets 100 %, and the step buttons grey out at the zoom limits.
   descending by default, with name and creation date available.
 - `Delete` opens a Radix confirmation dialog, then removes the archive.
 - Empty state: one line of text and the `+` tile.
-- Folder tiles sit between the `+` tile and the boards, each a mosaic of the four most recently
-  modified thumbnails it holds, its name and its board count. Clicking one opens it in place;
-  a breadcrumb takes the header's place and leads back, and the library holds no nesting.
+- Folder tiles sit between the `+` tile and the boards in name order, numbers counted by value,
+  each a mosaic of the four most recently modified thumbnails it holds, its name and its board
+  count. Clicking one opens it in place; a breadcrumb takes the header's place and leads back, and
+  the library holds no nesting.
 - The folder button in the library title bar makes a folder and starts its rename. A board tile
   drags onto a folder tile to file it and onto `Library` in the breadcrumb to take it out. New and
   imported boards land in the open folder.
