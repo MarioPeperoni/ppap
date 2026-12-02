@@ -1,3 +1,9 @@
+## 1.4.2
+
+### Fixed
+
+- Folders named with a number sort by its value.
+
 ## 1.4.1
 
 ### Fixed

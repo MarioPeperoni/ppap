@@ -12,6 +12,18 @@ describe('folder sort', () => {
     expect(sortFolders(FOLDERS).map((folder) => folder.name)).toEqual(['Archive', 'Sketches']);
   });
 
+  it('orders leading numbers by value', () => {
+    const names = ['11 test', 'cost', '2 test', '1 test', '10 test'];
+    const folders = names.map((name) => ({ id: name, name, color: null, createdAt: '' }));
+    expect(sortFolders(folders).map((folder) => folder.name)).toEqual([
+      '1 test',
+      '2 test',
+      '10 test',
+      '11 test',
+      'cost',
+    ]);
+  });
+
   it('leaves the source untouched', () => {
     sortFolders(FOLDERS);
     expect(FOLDERS[0]?.name).toBe('Sketches');
